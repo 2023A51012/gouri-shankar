@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SR University - Sparkill Fest</title>
+  <style>
+    * {margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif;}
+    body {line-height: 1.6; color: #333; background: #fdfdfd;}
+    header {background: #4a148c; color: #fff; padding: 1rem 2rem; position: sticky; top: 0; z-index: 1000; display: flex; justify-content: space-between; align-items: center;}
+    header h1 {font-size: 1.5rem;}
+    nav ul {list-style: none; display: flex; gap: 1.2rem;}
+    nav a {color: #fff; text-decoration: none; font-weight: bold; transition: 0.3s;}
+    nav a:hover {color: #ffd54f;}
+    .hero {background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://source.unsplash.com/1600x600/?college,festival') center/cover no-repeat; color: #fff; text-align: center; padding: 6rem 2rem;}
+    .hero h2 {font-size: 3rem; margin-bottom: 1rem;}
+    .hero p {font-size: 1.2rem; margin-bottom: 2rem;}
+    .btn {background: #ffd54f; color: #4a148c; padding: 0.8rem 1.5rem; text-decoration: none; border-radius: 25px; font-weight: bold; transition: 0.3s;}
+    .btn:hover {background: #fbc02d;}
+    section {padding: 4rem 2rem; text-align: center;}
+    section h2 {color: #4a148c; font-size: 2rem; margin-bottom: 2rem;}
+    .grid {display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;}
+    .card {background: #fff; border-radius: 10px; padding: 1.5rem; box-shadow: 0 4px 8px rgba(0,0,0,0.1);}
+    .card img {width: 100%; border-radius: 10px; margin-bottom: 1rem;}
+    form {max-width: 500px; margin: auto; text-align: left;}
+    form label {display: block; margin-bottom: 0.5rem; font-weight: bold;}
+    form input, form textarea {width: 100%; padding: 0.8rem; margin-bottom: 1rem; border: 1px solid #ccc; border-radius: 5px;}
+    form button {background: #4a148c; color: #fff; border: none; padding: 0.8rem 1.5rem; border-radius: 5px; cursor: pointer; transition: 0.3s;}
+    form button:hover {background: #6a1b9a;}
+    footer {background: #4a148c; color: #fff; padding: 2rem; text-align: center; margin-top: 2rem;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SR University - Sparkill Fest</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#register">Register</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to Sparkill 2025</h2>
+    <p>SR University’s Annual College Fest - Celebrate Talent, Culture, and Innovation</p>
+    <a href="#register" class="btn">Register Now</a>
+  </section>
+
+  <section id="about">
+    <h2>About Sparkill</h2>
+    <p>Sparkill is SR University’s signature fest bringing together students, innovators, and artists from across the country to celebrate culture, creativity, and technology.</p>
+  </section>
+
+  <section id="events">
+    <h2>Events</h2>
+    <div class="grid">
+      <div class="card"><img src="https://source.unsplash.com/400x250/?music,concert" alt="Music Event"><h3>Music Night</h3><p>Groove to live bands and performances.</p></div>
+      <div class="card"><img src="https://source.unsplash.com/400x250/?dance,stage" alt="Dance Event"><h3>Dance Battle</h3><p>Witness electrifying dance battles and showcases.</p></div>
+      <div class="card"><img src="https://source.unsplash.com/400x250/?technology,hackathon" alt="Tech Event"><h3>Hackathon</h3><p>Showcase your coding skills and creativity.</p></div>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <h2>Schedule</h2>
+    <p>3 Days of Non-stop Fun and Learning</p>
+    <ul>
+      <li><b>Day 1:</b> Inauguration, Cultural Events</li>
+      <li><b>Day 2:</b> Competitions, Hackathon</li>
+      <li><b>Day 3:</b> Star Night, Closing Ceremony</li>
+    </ul>
+  </section>
+
+  <section id="register">
+    <h2>Register Now</h2>
+    <form>
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required>
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+      <label for="dept">Department</label>
+      <input type="text" id="dept" name="dept" required>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="4"></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: sparkill@sruniversity.ac.in | Phone: +91 98765 43210</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 SR University - Sparkill Fest. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
